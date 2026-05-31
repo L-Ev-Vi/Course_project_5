@@ -3,10 +3,10 @@ from rest_framework.permissions import AllowAny, IsAuthenticated
 
 from .models import User
 from .permissions import UserIsObjPermissions
-from .serializers import UserSerializer, RetrieveUserSerializer
-
+from .serializers import RetrieveUserSerializer, UserSerializer
 
 # Users
+
 
 class UserViewSet(viewsets.ModelViewSet):
     """Класс описывающий логику обработки HTTP запросов"""

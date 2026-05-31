@@ -16,4 +16,11 @@ class RetrieveUserSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = User
-        fields = ("id", "first_name", "last_name", "email", "tg_chat_id", "city",)
+        fields = (
+            "id",
+            "first_name",
+            "last_name",
+            "email",
+            "tg_chat_id",
+            "city",
+        )
